@@ -1,0 +1,24 @@
+1. What type of cyber attack is shown?
+There’s a persistent hacker trying their best to force their way in. This is clearly a Brute Force Attack.
+
+2. Indicators include:
+
+135 failed attempts (they are very thirsty for that login)
+
+Super fast attempts (all that in just 2 minutes, they must be exhausted)
+
+A suspicious IP address from out of nowhere (185.45.22.14)
+
+3. Immediate action:
+
+Block that IP address immediately so they stop being annoying
+
+Lock the account for now so no one can get in
+
+Tell the user, "Hey, someone is trying to guess your password"
+
+4. Severity Level:
+MALALA (High Severity)
+
+5. Recommendation:
+Enable MFA so even if they guess your password, they still can't get in. Security first!
